@@ -80,7 +80,6 @@ $ns run
 
 ## OUTPUT
 
-<img width="1446" height="916" alt="image" src="https://github.com/user-attachments/assets/7f30119d-78e9-4a3c-aa9e-b560dcffd500" />
 
 ## RESULT
 
